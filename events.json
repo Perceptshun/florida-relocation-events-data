@@ -1,885 +1,959 @@
 {
-  "updatedAt": "2026-11-16T22:16:30.840Z",
+  "updatedAt": "2026-12-01T00:14:12.242Z",
   "byCommunity": {
     "lake-nona": [
       {
-        "title": "Forty Seasons of Joy - General Admission",
-        "startsAt": "2026-11-16T00:00:00.000Z",
-        "endsAt": "2026-11-16T00:00:00.000Z",
-        "venue": "Orlando Museum of Art (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/forty-seasons-of-joy-general-admission-tickets-1995938552941",
-        "source": "Eventbrite"
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
       },
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Taste of Baldwin Park",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Baldwin Park (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/taste-of-baldwin-park-tickets-2003039939379",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "CLASSIC WEEKEND'S BIGGEST DAY PARTY - 'I LOVE MY HBCU' DAY PARTY",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Wall Street Plaza (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-weekends-biggest-day-party-i-love-my-hbcu-day-party-tickets-2003070892962",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "TRAP RnB @ CELINE ORLANDO",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
+        "title": "MashBit @ CELINE ORLANDO",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
         "venue": "Celine Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/trap-rnb-celine-orlando-tickets-2002565834318",
-        "source": "Eventbrite"
+        "url": "https://www.eventbrite.com/e/mashbit-celine-orlando-tickets-1999542114290",
+        "source": "Eventbrite",
+        "summary": "Catch MashBit live at the CELINE ORLANDO rooftop on December 4th for a high energy night!"
       },
       {
-        "title": "Classic Tailgate Experience (FREE EVENT)",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Lake Lorna Doone Park (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-tailgate-experience-free-event-tickets-2004720809908",
-        "source": "Eventbrite"
+        "title": "Craze + Dieselboy",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "IRON COW (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/craze-dieselboy-tickets-2004166155923",
+        "source": "Eventbrite",
+        "summary": "Create and Destroy Tour"
+      },
+      {
+        "title": "First Friday: Last Damn Friday Edition",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "COSMO DOWNTOWN (ORLANDO, FL)",
+        "url": "https://www.eventbrite.com/e/first-friday-last-damn-friday-edition-tickets-2003183965164",
+        "source": "Eventbrite",
+        "summary": "LAST DAMN FRIDAY The #1 monthly Friday night event in Central Florida is BACK at COSMO LOUNGE DOWNTOWN!"
+      },
+      {
+        "title": "2000 Somethin’ w/ CHINGY (The Millennial Throwback Experience)",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Celine Orlando (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/2000-somethin-w-chingy-the-millennial-throwback-experience-tickets-2004497028572",
+        "source": "Eventbrite",
+        "summary": "Get ready to vibe with CHINGY and relive all those early 2000s hits in a night full of throwback jams!"
+      },
+      {
+        "title": "ABOOGIE B-Day + FRIENDS ARTIST ALBUM TOUR AFTERPARTY + TONY KHUU BDAY",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-06T00:00:00.000Z",
+        "venue": "Ohm Nightclub and Concert Venue (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/aboogie-b-day-friends-artist-album-tour-afterparty-tony-khuu-bday-tickets-2004483295496",
+        "source": "Eventbrite",
+        "summary": "It's going up for ABOOGIE’s \"ARTIST\" 10 year anniversary tour with Aboogie himself and all his friends at OHM for Tony Khuu’s birthday!"
+      },
+      {
+        "title": "2026 Hope for the Holidays Party - Presented by Guys with Ties Philanthropy",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "The Phoenix Jazz Club (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/2026-hope-for-the-holidays-party-presented-by-guys-with-ties-philanthropy-tickets-2004406782644",
+        "source": "Eventbrite",
+        "summary": "Join Guys With Ties Philanthropy to \"Party for a Purpose\" to spread holiday cheer this Holiday!"
       }
     ],
     "windermere": [
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "The Nature of Oaks",
+        "startsAt": "2026-12-07T00:00:00.000Z",
+        "endsAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://www.eventbrite.ca/e/the-nature-of-oaks-tickets-2004559879561",
+        "source": "Eventbrite",
+        "summary": "Join Doug Tallamy for a deep dive into the world of oak trees and the webs of life they sustain."
+      },
+      {
+        "title": "HBR Press Webinar:  The Scientific Mindset",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/hbr-press-webinar-the-scientific-mindset-tickets-2003821631441",
         "source": "Eventbrite"
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
+        "title": "A sweet history of cake and Christmas",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/a-sweet-history-of-cake-and-christmas-tickets-1997552015852",
+        "source": "Eventbrite",
+        "summary": "Join us for a festive tradition, Annie Gray’s Christmas lecture. The topic? That most iconic (and delicious) of puddings, the Christmas cake"
+      },
+      {
+        "title": "AI  - What does it mean for women?",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/ai-what-does-it-mean-for-women-tickets-2005027098024",
         "source": "Eventbrite"
       },
       {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
+        "title": "Coping with Chronic Illness & Mental Health Challenges",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/coping-with-chronic-illness-mental-health-challenges-tickets-2004492765822",
         "source": "Eventbrite"
       },
       {
-        "title": "CLASSIC WEEKEND'S BIGGEST DAY PARTY - 'I LOVE MY HBCU' DAY PARTY",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Wall Street Plaza (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-weekends-biggest-day-party-i-love-my-hbcu-day-party-tickets-2003070892962",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "TRAP RnB @ CELINE ORLANDO",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Celine Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/trap-rnb-celine-orlando-tickets-2002565834318",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Florida Classic Concert: YFN Lucci Live",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-22T00:00:00.000Z",
-        "venue": "Rum Jungle (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/florida-classic-concert-yfn-lucci-live-tickets-2001647576785",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Plies 40 & Up With A Good Job All White Affair Day Party-Fl Classic Orlando",
-        "startsAt": "2026-11-22T00:00:00.000Z",
-        "endsAt": "2026-11-22T00:00:00.000Z",
-        "venue": "Mango's - Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/plies-40-up-with-a-good-job-all-white-affair-day-party-fl-classic-orlando-tickets-2002769595774",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "HBR Book Webinar:  Unspeakable",
-        "startsAt": "2026-11-23T00:00:00.000Z",
-        "endsAt": "2026-11-23T00:00:00.000Z",
-        "url": "https://www.eventbrite.co.uk/e/hbr-book-webinar-unspeakable-tickets-2003706919334",
-        "source": "Eventbrite"
+        "title": "8th Annual Restoring Hope Training Summit",
+        "startsAt": "2026-12-15T00:00:00.000Z",
+        "endsAt": "2026-12-16T00:00:00.000Z",
+        "venue": "Rosen Centre Hotel (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/8th-annual-restoring-hope-training-summit-tickets-1995081801374",
+        "source": "Eventbrite",
+        "summary": "The Florida Department of Juvenile Justice (DJJ) is pleased to announce the 8th Annual Restoring Hope Training Summit."
       }
     ],
     "winter-park": [
       {
-        "title": "Crystal Bowl Sound Meditation for Community + Connection",
-        "startsAt": "2026-11-16T00:00:00.000Z",
-        "endsAt": "2026-11-16T00:00:00.000Z",
-        "venue": "Winter Park Community Center (Winter Park, FL)",
-        "url": "https://www.eventbrite.com/e/crystal-bowl-sound-meditation-for-community-connection-tickets-2004017552446",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Power Your Resilience: Wisdom & Practice (Community Center)",
-        "startsAt": "2026-11-16T00:00:00.000Z",
-        "endsAt": "2026-11-16T00:00:00.000Z",
-        "venue": "Winter Park Community Center (Winter Park, FL)",
-        "url": "https://www.eventbrite.com/e/power-your-resilience-wisdom-practice-community-center-tickets-1993913335461",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Introduction to American Mahjong at Sixty Vines",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
+        "title": "Mahjong at Sixty Vines",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
         "venue": "Sixty Vines Winter Park (Winter Park, FL)",
-        "url": "https://www.eventbrite.com/e/introduction-to-american-mahjong-at-sixty-vines-tickets-2004375527158",
+        "url": "https://www.eventbrite.com/e/mahjong-at-sixty-vines-tickets-2005471190316",
         "source": "Eventbrite"
       },
       {
         "title": "Wacky Winter Park Scavenger Hunt",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
         "venue": "CFS Coffee Winter Park (Winter Park, FL)",
-        "url": "https://www.eventbrite.com/e/wacky-winter-park-scavenger-hunt-tickets-1994859575691",
+        "url": "https://www.eventbrite.com/e/wacky-winter-park-scavenger-hunt-tickets-1994859603775",
+        "source": "Eventbrite",
+        "summary": "Wacky Winter Park Scavenger Hunt"
+      },
+      {
+        "title": "Magic Makers Social",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
+        "venue": "1116 Solana Ave (Winter Park, FL)",
+        "url": "https://www.eventbrite.com/e/magic-makers-social-tickets-2004454899563",
         "source": "Eventbrite"
       },
       {
-        "title": "Ladies Love Wednesday: Moomoo & Margarita",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Aroma Gastro Bar (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/ladies-love-wednesday-moomoo-margarita-tickets-2004411146697",
+        "title": "Referral Networking Meeting Winter Park Area",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "369 N New York Ave (Winter Park, FL)",
+        "url": "https://www.eventbrite.com/e/referral-networking-meeting-winter-park-area-tickets-1237851821119",
+        "source": "Eventbrite",
+        "summary": "Are you looking for a place to grow your business and meet a group of people who want to help you?"
+      },
+      {
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "Hannibal Square Food & Music Fest",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "Hannibal Square (Winter Park, FL)",
+        "url": "https://www.eventbrite.com/e/hannibal-square-food-music-fest-tickets-1998956595989",
         "source": "Eventbrite"
       },
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
+        "title": "America Recycles Day: D.I.Y. Planters!",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "MLK, Jr. Learning Garden (Winter Park, FL)",
+        "url": "https://www.eventbrite.com/e/america-recycles-day-diy-planters-tickets-2003940074708",
+        "source": "Eventbrite",
+        "summary": "Join us to make new planters from your recyclables!"
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Taste of Baldwin Park",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Baldwin Park (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/taste-of-baldwin-park-tickets-2003039939379",
+        "title": "Community Shred Event (and Toy & Food Drive)",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "Nelson Financial Planning (Winter Park, FL)",
+        "url": "https://www.eventbrite.com/e/community-shred-event-and-toy-food-drive-tickets-1994844115449",
         "source": "Eventbrite"
       }
     ],
     "dr-phillips": [
       {
-        "title": "MOVE Monthly Business Networking",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "venue": "RAWSHA MEDITERRANEAN (orlando, FL)",
-        "url": "https://www.eventbrite.com/e/move-monthly-business-networking-tickets-2004248049870",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Creative Networking Event: Passport Edition",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "venue": "Cleopatra Hookah Lounge Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/creative-networking-event-passport-edition-tickets-2003893064098",
-        "source": "Eventbrite"
+        "title": "Laughter at Lizzy’s with Rauce Padgett",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
+        "venue": "Lizzy’s Live (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/laughter-at-lizzys-with-rauce-padgett-tickets-2004486416832",
+        "source": "Eventbrite",
+        "summary": "Laughter at Lizzy's is a monthly standup comedy show featuring some of the country's funniest comedians."
       },
       {
         "title": "Sing It Loud Karaoke Wednesday’s",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
         "venue": "Lizzy's Live (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/sing-it-loud-karaoke-wednesdays-tickets-2003569544442",
+        "url": "https://www.eventbrite.com/e/sing-it-loud-karaoke-wednesdays-tickets-2003569610640",
         "source": "Eventbrite"
       },
       {
-        "title": "AMG & Merge Network - Private Event at London House",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "venue": "London House (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/amg-merge-network-private-event-at-london-house-tickets-2003436442330",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
       },
       {
         "title": "Hooked On BINGO & Karaoke Thursdays",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
         "venue": "King Cajun Crawfish (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/hooked-on-bingo-karaoke-thursdays-tickets-2000082913836",
-        "source": "Eventbrite"
+        "url": "https://www.eventbrite.com/e/hooked-on-bingo-karaoke-thursdays-tickets-2000082915842",
+        "source": "Eventbrite",
+        "summary": "Get ready to have a blast with BINGO and Karaoke at our event - it's gonna be a night full of fun, music, and prizes!"
       },
       {
-        "title": "Realtors Lunch and Learn !",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Sixty Vines Sand Lake (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/realtors-lunch-and-learn-tickets-2003792543438",
-        "source": "Eventbrite"
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "The Bond Room - Friday & Saturday Nights",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "London House Orlando (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/the-bond-room-friday-saturday-nights-tickets-1990752360901",
+        "source": "Eventbrite",
+        "summary": "Exclusive nightlife at The Bond Room: DJs, dancing, VIP booths, themed nights & Ladies Night. RSVP required. Fri–Sat, 10PM–2AM."
+      },
+      {
+        "title": "Friday Business Networking Alliance",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "HarborChase of Dr. Phillips (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/friday-business-networking-alliance-tickets-1999417488531",
+        "source": "Eventbrite",
+        "summary": "This networking group is Committed to Growing Your Business through the following activities:"
+      },
+      {
+        "title": "Fish Fry Friday's",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "King Cajun Crawfish (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/fish-fry-fridays-tickets-2003748965094",
+        "source": "Eventbrite",
+        "summary": "Get ready to reel in the fun!"
       }
     ],
     "lake-conway": [
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "Jesus 26",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Addition Financial Arena (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/jesus-26-registration-1989392939836",
+        "source": "Eventbrite",
+        "summary": "Join us in Orlando, Florida, for Jesus 26!"
+      },
+      {
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "The Nature of Oaks",
+        "startsAt": "2026-12-07T00:00:00.000Z",
+        "endsAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://www.eventbrite.ca/e/the-nature-of-oaks-tickets-2004559879561",
+        "source": "Eventbrite",
+        "summary": "Join Doug Tallamy for a deep dive into the world of oak trees and the webs of life they sustain."
+      },
+      {
+        "title": "HBR Press Webinar:  The Scientific Mindset",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/hbr-press-webinar-the-scientific-mindset-tickets-2003821631441",
         "source": "Eventbrite"
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
+        "title": "A sweet history of cake and Christmas",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/a-sweet-history-of-cake-and-christmas-tickets-1997552015852",
+        "source": "Eventbrite",
+        "summary": "Join us for a festive tradition, Annie Gray’s Christmas lecture. The topic? That most iconic (and delicious) of puddings, the Christmas cake"
+      },
+      {
+        "title": "AI  - What does it mean for women?",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/ai-what-does-it-mean-for-women-tickets-2005027098024",
         "source": "Eventbrite"
       },
       {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "CLASSIC WEEKEND'S BIGGEST DAY PARTY - 'I LOVE MY HBCU' DAY PARTY",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Wall Street Plaza (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-weekends-biggest-day-party-i-love-my-hbcu-day-party-tickets-2003070892962",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "TRAP RnB @ CELINE ORLANDO",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Celine Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/trap-rnb-celine-orlando-tickets-2002565834318",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Florida Classic Concert: YFN Lucci Live",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-22T00:00:00.000Z",
-        "venue": "Rum Jungle (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/florida-classic-concert-yfn-lucci-live-tickets-2001647576785",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Plies 40 & Up With A Good Job All White Affair Day Party-Fl Classic Orlando",
-        "startsAt": "2026-11-22T00:00:00.000Z",
-        "endsAt": "2026-11-22T00:00:00.000Z",
-        "venue": "Mango's - Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/plies-40-up-with-a-good-job-all-white-affair-day-party-fl-classic-orlando-tickets-2002769595774",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "HBR Book Webinar:  Unspeakable",
-        "startsAt": "2026-11-23T00:00:00.000Z",
-        "endsAt": "2026-11-23T00:00:00.000Z",
-        "url": "https://www.eventbrite.co.uk/e/hbr-book-webinar-unspeakable-tickets-2003706919334",
+        "title": "Coping with Chronic Illness & Mental Health Challenges",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/coping-with-chronic-illness-mental-health-challenges-tickets-2004492765822",
         "source": "Eventbrite"
       }
     ],
     "oviedo": [
       {
-        "title": "Crafty Tuesdays at Cafe Büeno",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "Cafe Büeno (former PressWaffle Oviedo) (Oviedo, FL)",
-        "url": "https://www.eventbrite.com/e/crafty-tuesdays-at-cafe-bueno-tickets-2003264376677",
-        "source": "Eventbrite"
-      },
-      {
         "title": "Dinner with Entrepreneurs: Small Town, Small Business Edition | Oviedo",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
         "venue": "Restaurant of the Week (Oviedo, FL)",
-        "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-small-town-small-business-edition-oviedo-tickets-1977166812159",
-        "source": "Eventbrite"
+        "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-small-town-small-business-edition-oviedo-tickets-1977166814165",
+        "source": "Eventbrite",
+        "summary": "Dinner with Entrepreneurs series for cities under 100,000 population. Meet others in your town over fun food and a relaxed atmosphere!"
       },
       {
-        "title": "BNI Thrive Health & Wellness Visitor Day",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "Ford's Garage Oviedo (Oviedo, FL)",
-        "url": "https://www.eventbrite.com/e/bni-thrive-health-wellness-visitor-day-tickets-2004786573609",
+        "title": "Caregiver Social",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "Kinbridge at Oviedo (Oviedo, FL)",
+        "url": "https://www.eventbrite.com/e/caregiver-social-tickets-2004389510984",
+        "source": "Eventbrite",
+        "summary": "Join Agape’s Way for Caregiver Night Out! Enjoy chair massages, refreshments, and community with fellow caregivers. Free to attend!"
+      },
+      {
+        "title": "The Crazy Cork Pages & Pinot Book Club",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "The Crazy Cork Wine Bar (Oviedo, FL)",
+        "url": "https://www.eventbrite.com/e/the-crazy-cork-pages-pinot-book-club-tickets-1992295649920",
+        "source": "Eventbrite",
+        "summary": "Pages & Pinot Book Club at The Crazy Cork. Great books, great wine, and great conversation. Join fellow readers each month!"
+      },
+      {
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "Wine Down Wednesday: Ugly Christmas Sweater Edition!",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "Oviedo Park Pub (Oviedo, FL)",
+        "url": "https://www.eventbrite.com/e/wine-down-wednesday-ugly-christmas-sweater-edition-tickets-2005286961282",
         "source": "Eventbrite"
       },
       {
         "title": "Real Estate Career Night",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
         "venue": "KW Oviedo (Oviedo, FL)",
-        "url": "https://www.eventbrite.com/e/real-estate-career-night-tickets-1999052406561",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Fall United Plates Project",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Oviedo Amphitheatre & Cultural Center (Oviedo, FL)",
-        "url": "https://www.eventbrite.com/e/fall-united-plates-project-tickets-2002962383407",
-        "source": "Eventbrite"
+        "url": "https://www.eventbrite.com/e/real-estate-career-night-tickets-1999052417594",
+        "source": "Eventbrite",
+        "summary": "Join us for Real Estate Career Night and discover what it takes to build a successful and rewarding business."
       },
       {
         "title": "A Night Out in Oviedo | Dinner with Strangers",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
         "venue": "Restaurant of the Week (Oviedo, FL)",
-        "url": "https://www.eventbrite.com/e/a-night-out-in-oviedo-dinner-with-strangers-tickets-1758727674819",
-        "source": "Eventbrite"
+        "url": "https://www.eventbrite.com/e/a-night-out-in-oviedo-dinner-with-strangers-tickets-1758727694879",
+        "source": "Eventbrite",
+        "summary": "City life can be lonely, even when you’re surrounded by so many people. Take the opportunity to meet others over dinner!"
+      },
+      {
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
       }
     ],
     "lake-mary": [
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "Jesus School Preview Day",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "7601 Forest City Rd (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/jesus-school-preview-day-tickets-2003029811085",
+        "source": "Eventbrite",
+        "summary": "Join us on December 2nd for a day at Jesus School and House of Bethany! For ages 16 (with parent or guardian) and up."
+      },
+      {
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "Jesus 26",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Addition Financial Arena (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/jesus-26-registration-1989392939836",
+        "source": "Eventbrite",
+        "summary": "Join us in Orlando, Florida, for Jesus 26!"
+      },
+      {
+        "title": "Krampus Fitmas",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "381 Orange Ln (Casselberry, FL)",
+        "url": "https://www.eventbrite.com/e/krampus-fitmas-tickets-2003965296146",
         "source": "Eventbrite"
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
+        "title": "The Nature of Oaks",
+        "startsAt": "2026-12-07T00:00:00.000Z",
+        "endsAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://www.eventbrite.ca/e/the-nature-of-oaks-tickets-2004559879561",
+        "source": "Eventbrite",
+        "summary": "Join Doug Tallamy for a deep dive into the world of oak trees and the webs of life they sustain."
+      },
+      {
+        "title": "HBR Press Webinar:  The Scientific Mindset",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/hbr-press-webinar-the-scientific-mindset-tickets-2003821631441",
         "source": "Eventbrite"
       },
       {
-        "title": "Taste of Baldwin Park",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Baldwin Park (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/taste-of-baldwin-park-tickets-2003039939379",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "CLASSIC WEEKEND'S BIGGEST DAY PARTY - 'I LOVE MY HBCU' DAY PARTY",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Wall Street Plaza (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-weekends-biggest-day-party-i-love-my-hbcu-day-party-tickets-2003070892962",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "TRAP RnB @ CELINE ORLANDO",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Celine Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/trap-rnb-celine-orlando-tickets-2002565834318",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Rock The Boat Orlando: All Black Boat Ride | Classic Weekend Kickoff 2026",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "St Johns Rivership Company (Sanford, FL)",
-        "url": "https://www.eventbrite.com/e/rock-the-boat-orlando-all-black-boat-ride-classic-weekend-kickoff-2026-tickets-1994895795024",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "DYLAN GOSSETT w/ BUFFALO TRAFFIC JAM - APOPKA",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Apopka Amphitheater (Apopka, FL)",
-        "url": "https://www.eventbrite.com/e/dylan-gossett-w-buffalo-traffic-jam-apopka-tickets-1991578940222",
+        "title": "The Journalist Who Exposed Jeffery Epstein: Julie K. Brown",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-08T00:00:00.000Z",
+        "venue": "Winter Park Events Center (Winter Park, FL)",
+        "url": "https://www.eventbrite.com/e/the-journalist-who-exposed-jeffery-epstein-julie-k-brown-tickets-1992327253447",
         "source": "Eventbrite"
       }
     ],
     "winter-garden": [
       {
-        "title": "New Dirty Sodas | Harrell's Hot Dogs + Cold Cones",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "Harrell's Hot Dogs + Cold Cones (Winter Garden, FL)",
-        "url": "https://www.eventbrite.com/e/new-dirty-sodas-harrells-hot-dogs-cold-cones-tickets-1986917152690",
+        "title": "BECOME A TRAVEL BUSINESS OWNER  | Ocoee, FL",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
+        "venue": "Fairfield Inn & Suites Orlando Ocoee (Ocoee, FL)",
+        "url": "https://www.eventbrite.com/e/become-a-travel-business-owner-ocoee-fl-tickets-1291898295579",
+        "source": "Eventbrite",
+        "summary": "FREE EVENT – YOU CAN’T AFFORD TO MISS"
+      },
+      {
+        "title": "Holiday Pop-Up: All The Trimmings At AJ's Pizza Joint",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "AJ's Pizza Joint (Winter Garden, FL)",
+        "url": "https://www.eventbrite.com/e/holiday-pop-up-all-the-trimmings-at-ajs-pizza-joint-tickets-2004902928630",
         "source": "Eventbrite"
       },
       {
-        "title": "Holiday Crafting Class",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "venue": "1200 E Plant St (Winter Garden, FL)",
-        "url": "https://www.eventbrite.com/e/holiday-crafting-class-tickets-2002943068636",
+        "title": "Soap Making Class",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
+        "venue": "95 E Palmetto St (Winter Garden, FL)",
+        "url": "https://www.eventbrite.com/e/soap-making-class-tickets-2003519821720",
+        "source": "Eventbrite",
+        "summary": "Join us to create your own all natural soap in this fun interactive workshop!"
+      },
+      {
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "December OBSE",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "146 W Plant St (Winter Garden, FL)",
+        "url": "https://www.eventbrite.com/e/december-obse-tickets-1999286109573",
         "source": "Eventbrite"
       },
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
+        "title": "Mahjong 101 in Winter Garden",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "Winter Garden (Winter Garden, FL)",
+        "url": "https://www.eventbrite.com/e/mahjong-101-in-winter-garden-tickets-2004149043740",
         "source": "Eventbrite"
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
+        "title": "Become a Travel Business Owner",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "Fairfield by Marriott Inn & Suites Orlando Ocoee (Ocoee, FL)",
+        "url": "https://www.eventbrite.com/e/become-a-travel-business-owner-tickets-1989029976202",
+        "source": "Eventbrite",
+        "summary": "Ready to ditch the 9-to-5 and start your own travel business? Let’s make those adventure dreams a reality!"
       },
       {
-        "title": "Business Networking Munchie Mob Food and Fun Winter Garden, FL",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "venue": "New Weekly Selected Restaurant (Winter Garden, FL)",
-        "url": "https://www.eventbrite.com/e/business-networking-munchie-mob-food-and-fun-winter-garden-fl-tickets-2004682055994",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "The Intentional Execution Plan: From Strategy to Results",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "venue": "Palm Circle Realty (Winter Garden, FL)",
-        "url": "https://www.eventbrite.com/e/the-intentional-execution-plan-from-strategy-to-results-tickets-2003066931112",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Up To No Good Thursdays | Harlow Grove",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Harlow Grove (Winter Garden, FL)",
-        "url": "https://www.eventbrite.com/e/up-to-no-good-thursdays-harlow-grove-tickets-1987685420600",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Broker’s Open “A taste of what's Possible\"",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "215 Center St (Winter Garden, FL)",
-        "url": "https://www.eventbrite.com/e/brokers-open-a-taste-of-whats-possible-tickets-2004550292887",
-        "source": "Eventbrite"
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
       }
     ],
     "avalon-park": [
       {
-        "title": "Free Event: Anti-Inflammatory Holiday Bites",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "The Table - Event Venue (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/free-event-anti-inflammatory-holiday-bites-tickets-2002574727919",
-        "source": "Eventbrite"
+        "title": "Weekly Pub Poll Game Nights at The Brass Tap - Orlando",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
+        "venue": "The Brass Tap (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/weekly-pub-poll-game-nights-at-the-brass-tap-orlando-tickets-1988598018204",
+        "source": "Eventbrite",
+        "summary": "Weekly Pub Poll Game Nights at The Brass Tap - Orlando"
       },
       {
         "title": "Half Off Wednesday @ Launch Orlando",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
         "venue": "Launch Family Entertainment Park Orlando, FL (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/half-off-wednesday-launch-orlando-tickets-1998222847327",
+        "url": "https://www.eventbrite.com/e/half-off-wednesday-launch-orlando-tickets-1998222849333",
+        "source": "Eventbrite",
+        "summary": "Wednesdays just became the BEST day of the week! Join us every Wednesday for 50% OFF some of your Launch favorites!"
+      },
+      {
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "Girls Night Out at Keg Social Orlando | 21+",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "KEG SOCIAL ORLANDO - Dining & Entertainment (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/girls-night-out-at-keg-social-orlando-21-tickets-2003010715971",
         "source": "Eventbrite"
       },
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
+        "title": "Crema at Nona Social and Toy Drive",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "Guacamole Mexican Grill (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/crema-at-nona-social-and-toy-drive-tickets-2004237081062",
+        "source": "Eventbrite",
+        "summary": "Join us as we end the year, while giving back to the needy children. Help us provide toys for 25 area schools and their families."
       },
       {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
+        "title": "Jesus 26",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Addition Financial Arena (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/jesus-26-registration-1989392939836",
+        "source": "Eventbrite",
+        "summary": "Join us in Orlando, Florida, for Jesus 26!"
       },
       {
-        "title": "Taste of Baldwin Park",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Baldwin Park (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/taste-of-baldwin-park-tickets-2003039939379",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "The Table",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "DUO58 Community Coffee Bar & Cafe (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/the-table-tickets-2002343259591",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "CLASSIC WEEKEND'S BIGGEST DAY PARTY - 'I LOVE MY HBCU' DAY PARTY",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Wall Street Plaza (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-weekends-biggest-day-party-i-love-my-hbcu-day-party-tickets-2003070892962",
-        "source": "Eventbrite"
+        "title": "MashBit @ CELINE ORLANDO",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Celine Orlando (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/mashbit-celine-orlando-tickets-1999542114290",
+        "source": "Eventbrite",
+        "summary": "Catch MashBit live at the CELINE ORLANDO rooftop on December 4th for a high energy night!"
       }
     ],
     "hunters-creek": [
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "The Nature of Oaks",
+        "startsAt": "2026-12-07T00:00:00.000Z",
+        "endsAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://www.eventbrite.ca/e/the-nature-of-oaks-tickets-2004559879561",
+        "source": "Eventbrite",
+        "summary": "Join Doug Tallamy for a deep dive into the world of oak trees and the webs of life they sustain."
+      },
+      {
+        "title": "HBR Press Webinar:  The Scientific Mindset",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/hbr-press-webinar-the-scientific-mindset-tickets-2003821631441",
         "source": "Eventbrite"
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
+        "title": "A sweet history of cake and Christmas",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/a-sweet-history-of-cake-and-christmas-tickets-1997552015852",
+        "source": "Eventbrite",
+        "summary": "Join us for a festive tradition, Annie Gray’s Christmas lecture. The topic? That most iconic (and delicious) of puddings, the Christmas cake"
+      },
+      {
+        "title": "AI  - What does it mean for women?",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/ai-what-does-it-mean-for-women-tickets-2005027098024",
         "source": "Eventbrite"
       },
       {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
+        "title": "Coping with Chronic Illness & Mental Health Challenges",
+        "startsAt": "2026-12-09T00:00:00.000Z",
+        "endsAt": "2026-12-09T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/coping-with-chronic-illness-mental-health-challenges-tickets-2004492765822",
         "source": "Eventbrite"
       },
       {
-        "title": "CLASSIC WEEKEND'S BIGGEST DAY PARTY - 'I LOVE MY HBCU' DAY PARTY",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Wall Street Plaza (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-weekends-biggest-day-party-i-love-my-hbcu-day-party-tickets-2003070892962",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "TRAP RnB @ CELINE ORLANDO",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Celine Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/trap-rnb-celine-orlando-tickets-2002565834318",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Florida Classic Concert: YFN Lucci Live",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-22T00:00:00.000Z",
-        "venue": "Rum Jungle (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/florida-classic-concert-yfn-lucci-live-tickets-2001647576785",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Plies 40 & Up With A Good Job All White Affair Day Party-Fl Classic Orlando",
-        "startsAt": "2026-11-22T00:00:00.000Z",
-        "endsAt": "2026-11-22T00:00:00.000Z",
-        "venue": "Mango's - Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/plies-40-up-with-a-good-job-all-white-affair-day-party-fl-classic-orlando-tickets-2002769595774",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "HBR Book Webinar:  Unspeakable",
-        "startsAt": "2026-11-23T00:00:00.000Z",
-        "endsAt": "2026-11-23T00:00:00.000Z",
-        "url": "https://www.eventbrite.co.uk/e/hbr-book-webinar-unspeakable-tickets-2003706919334",
-        "source": "Eventbrite"
+        "title": "8th Annual Restoring Hope Training Summit",
+        "startsAt": "2026-12-15T00:00:00.000Z",
+        "endsAt": "2026-12-16T00:00:00.000Z",
+        "venue": "Rosen Centre Hotel (Orlando, FL)",
+        "url": "https://www.eventbrite.com/e/8th-annual-restoring-hope-training-summit-tickets-1995081801374",
+        "source": "Eventbrite",
+        "summary": "The Florida Department of Juvenile Justice (DJJ) is pleased to announce the 8th Annual Restoring Hope Training Summit."
       }
     ],
     "sanford": [
       {
-        "title": "Plant Bingo SANFORD FL",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "555 W 1st St (Sanford, FL)",
-        "url": "https://www.eventbrite.com/e/plant-bingo-sanford-fl-tickets-2004523812684",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Classic Comedy Event",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "The Bayou Kitchen and Lounge (Sanford, FL)",
-        "url": "https://www.eventbrite.com/e/classic-comedy-event-tickets-2003859986161",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Rock The Boat Orlando: All Black Boat Ride | Classic Weekend Kickoff 2026",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
+        "title": "Taco Tuesday Buffet Cruise Aboard the Barbara Lee",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
         "venue": "St Johns Rivership Company (Sanford, FL)",
-        "url": "https://www.eventbrite.com/e/rock-the-boat-orlando-all-black-boat-ride-classic-weekend-kickoff-2026-tickets-1994895795024",
+        "url": "https://www.eventbrite.com/e/taco-tuesday-buffet-cruise-aboard-the-barbara-lee-tickets-1994690898172",
+        "source": "Eventbrite",
+        "summary": "Taco Tuesday aboard the Barbara Lee! Mexican buffet, Sunset Margaritas, scenic Lake Monroe cruise, and fun from Historic Downtown Sanford."
+      },
+      {
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "Approach to Inflammation with Dr. Patrick Flynn",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "200 Fairmont Dr (Sanford, FL)",
+        "url": "https://www.eventbrite.com/e/approach-to-inflammation-with-dr-patrick-flynn-tickets-2000973703211",
+        "source": "Eventbrite",
+        "summary": "Have you tried changing your diet, adding supplements, even seeing multiple doctors, yet you still don’t feel “right\"?"
+      },
+      {
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "December 2026 Farm to Fork Workshop: Grains and Agriculture (IN PERSON)",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "UF/IFAS Extension Seminole County (Sanford, FL)",
+        "url": "https://www.eventbrite.com/e/december-2026-farm-to-fork-workshop-grains-and-agriculture-in-person-tickets-1538108958299",
         "source": "Eventbrite"
       },
       {
-        "title": "Let’s Play! Trivia, Bingo & Game Show Night Cruise Aboard the Barbara Lee",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "St Johns Rivership Company (Sanford, FL)",
-        "url": "https://www.eventbrite.com/e/lets-play-trivia-bingo-game-show-night-cruise-aboard-the-barbara-lee-tickets-1981805294986",
-        "source": "Eventbrite"
+        "title": "KILLER BEAZ BRINGS “OPERATION: LAUGHTER” TOUR TO SANFORD, FL",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "American Legion Post 53 (Sanford, FL)",
+        "url": "https://www.eventbrite.com/e/killer-beaz-brings-operation-laughter-tour-to-sanford-fl-tickets-2004622180906",
+        "source": "Eventbrite",
+        "summary": "Comedian, tv personality & Grand Ole Opry regular, Killer Beaz, brings his outrageously funny show to American Legion Post #53 in Sanford"
       },
       {
-        "title": "Downton Abbey Themed High Tea Cruise Aboard the Barbara Lee",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "St Johns Rivership Company (Sanford, FL)",
-        "url": "https://www.eventbrite.com/e/downton-abbey-themed-high-tea-cruise-aboard-the-barbara-lee-tickets-1983560047498",
+        "title": "Curate Your Night: Sanford | Dinner with New Friends",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "Restaurant of the Week (Sanford, FL)",
+        "url": "https://www.eventbrite.com/e/curate-your-night-sanford-dinner-with-new-friends-tickets-1836191180249",
+        "source": "Eventbrite",
+        "summary": "Are you in search for new connections? Meet others in the city over fun food and a relaxed atmosphere through our dinner series!"
+      },
+      {
+        "title": "Acron Aviation Academy Open House - Sanford, Florida",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "1300 E 26th Pl (Sanford, FL)",
+        "url": "https://www.eventbrite.co.uk/e/acron-aviation-academy-open-house-sanford-florida-tickets-1999086479474",
         "source": "Eventbrite"
       }
     ],
     "altamonte-springs": [
       {
-        "title": "Building Residual Income in Today's Economy",
-        "startsAt": "2026-11-16T00:00:00.000Z",
-        "endsAt": "2026-11-16T00:00:00.000Z",
-        "venue": "Embassy Suites by Hilton Orlando North (Altamonte Springs, FL)",
-        "url": "https://www.eventbrite.com/e/building-residual-income-in-todays-economy-tickets-1980129081386",
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "3rd Annual Perinatal Provider Speed Networking Event",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "222 S Westmonte Dr suite 230 (Altamonte Springs, FL)",
+        "url": "https://www.eventbrite.com/e/3rd-annual-perinatal-provider-speed-networking-event-registration-2004793270640",
+        "source": "Eventbrite",
+        "summary": "Join us for a dynamic speed networking event! Expand your network, share knowledge, and explore collaboration opportunities."
+      },
+      {
+        "title": "90s vs. 2000s Party at Rayn in Altamonte Springs",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Rayn at Opal Hotel (Altamonte Springs, FL)",
+        "url": "https://www.eventbrite.com/e/90s-vs-2000s-party-at-rayn-in-altamonte-springs-tickets-2005175091677",
         "source": "Eventbrite"
       },
       {
-        "title": "First Aid/CPR/Fire Extinguisher Training Public Safety Education Nov 2026",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "Early Learning Coalition of Seminole (Longwood, FL)",
-        "url": "https://www.eventbrite.com/e/first-aidcprfire-extinguisher-training-public-safety-education-nov-2026-tickets-1739576051799",
+        "title": "Silk Saturdays: Naughty or Nice Edition",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Rayn at Opal Hotel (Altamonte Springs, FL)",
+        "url": "https://www.eventbrite.com/e/silk-saturdays-naughty-or-nice-edition-tickets-2004870094422",
+        "source": "Eventbrite",
+        "summary": "The first-ever Silk Saturdays, an upscale, dress-to-impress night at RAYN with a holiday twist."
+      },
+      {
+        "title": "HIIT IN THE PARK",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "753 W State Rd 436 (Altamonte Springs, FL)",
+        "url": "https://www.eventbrite.com/e/hiit-in-the-park-tickets-1998399464594",
+        "source": "Eventbrite",
+        "summary": "Get Ready for HIIT IN THE PARK! Join us in person for an energizing workout session that'll have you sweating and smiling!"
+      },
+      {
+        "title": "Make a Cutting Board",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Rockler Woodworking and Hardware - Altamonte Springs (Altamonte Springs, FL)",
+        "url": "https://www.eventbrite.com/e/make-a-cutting-board-tickets-2004087343192",
         "source": "Eventbrite"
       },
       {
-        "title": "Planning for the Future & Beyond (FREE Workshop for Seniors & Families)",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "One Senior Place Orlando (Altamonte Springs, FL)",
-        "url": "https://www.eventbrite.com/e/planning-for-the-future-beyond-free-workshop-for-seniors-families-tickets-2003089018175",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "An Evening of Free Financial Help | Bring Your Questions, Leave with Answer",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "Petra WorldWide (Altamonte Springs, FL)",
-        "url": "https://www.eventbrite.com/e/an-evening-of-free-financial-help-bring-your-questions-leave-with-answer-tickets-2004359168228",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Bracelet Workshop at the Altamonte Inspiration Co.",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Altamonte Mall (Altamonte Springs, FL)",
-        "url": "https://www.eventbrite.com/e/bracelet-workshop-at-the-altamonte-inspiration-co-tickets-1992454988506",
-        "source": "Eventbrite"
+        "title": "Light Up the Holidays",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "274 Cranes Roost Blvd (Altamonte Springs, FL)",
+        "url": "https://www.eventbrite.com/e/light-up-the-holidays-tickets-2004828375640",
+        "source": "Eventbrite",
+        "summary": "Celebrate the magic of the season at Light Up the Holidays, presented by the City of Altamonte Springs and Duke Energy!"
       }
     ],
     "apopka": [
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
-        "source": "Eventbrite"
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
-        "source": "Eventbrite"
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
       },
       {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
+        "title": "Home for the Holidays | Exclusive Broker Open House in Apopka",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "1086 Rock Creek St (Apopka, FL)",
+        "url": "https://www.eventbrite.com/e/home-for-the-holidays-exclusive-broker-open-house-in-apopka-tickets-2005654456470",
+        "source": "Eventbrite",
+        "summary": "Tour a 4-bedroom Apopka pool home at our holiday broker open house. Enjoy light bites and refreshments, and enter to win a holiday giveaway."
       },
       {
-        "title": "Dinner with Entrepreneurs: Small Town Edition | Apopka",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Restaurant of the Week (Apopka, FL)",
-        "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-small-town-edition-apopka-tickets-1908427450879",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "CLASSIC WEEKEND'S BIGGEST DAY PARTY - 'I LOVE MY HBCU' DAY PARTY",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-20T00:00:00.000Z",
-        "venue": "Wall Street Plaza (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/classic-weekends-biggest-day-party-i-love-my-hbcu-day-party-tickets-2003070892962",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "TRAP RnB @ CELINE ORLANDO",
-        "startsAt": "2026-11-20T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Celine Orlando (Orlando, FL)",
-        "url": "https://www.eventbrite.com/e/trap-rnb-celine-orlando-tickets-2002565834318",
-        "source": "Eventbrite"
+        "title": "Live R&B and Poetry ft Rashad + Don D’Rel",
+        "startsAt": "2026-12-05T00:00:00.000Z",
+        "endsAt": "2026-12-05T00:00:00.000Z",
+        "venue": "Just Like Momma’s (Apopka, FL)",
+        "url": "https://www.eventbrite.com/e/live-rb-and-poetry-ft-rashad-don-drel-tickets-2004851150761",
+        "source": "Eventbrite",
+        "summary": "Live Music & Poetry Saturday, December 5th at 8pm Just Like Momma's | emgevents4u.com"
       },
       {
         "title": "FloraBlitz at Greeneyes Wildlife Preserve",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
+        "startsAt": "2026-12-06T00:00:00.000Z",
+        "endsAt": "2026-12-06T00:00:00.000Z",
         "venue": "Greeneyes Wildlife Preserve (Apopka, FL)",
-        "url": "https://www.eventbrite.com/e/florablitz-at-greeneyes-wildlife-preserve-tickets-2002749324141",
+        "url": "https://www.eventbrite.com/e/florablitz-at-greeneyes-wildlife-preserve-tickets-2005419992181",
         "source": "Eventbrite"
       },
       {
-        "title": "Anatomy Haus Presents: Fundamentals 01 | Understand Your Body",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Anatomy Haus (Apopka, FL)",
-        "url": "https://www.eventbrite.com/e/anatomy-haus-presents-fundamentals-01-understand-your-body-tickets-2003275594229",
+        "title": "The Nature of Oaks",
+        "startsAt": "2026-12-07T00:00:00.000Z",
+        "endsAt": "2026-12-07T00:00:00.000Z",
+        "url": "https://www.eventbrite.ca/e/the-nature-of-oaks-tickets-2004559879561",
+        "source": "Eventbrite",
+        "summary": "Join Doug Tallamy for a deep dive into the world of oak trees and the webs of life they sustain."
+      },
+      {
+        "title": "HBR Press Webinar:  The Scientific Mindset",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-08T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/hbr-press-webinar-the-scientific-mindset-tickets-2003821631441",
+        "source": "Eventbrite"
+      },
+      {
+        "title": "The Journalist Who Exposed Jeffery Epstein: Julie K. Brown",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-08T00:00:00.000Z",
+        "venue": "Winter Park Events Center (Winter Park, FL)",
+        "url": "https://www.eventbrite.com/e/the-journalist-who-exposed-jeffery-epstein-julie-k-brown-tickets-1992327253447",
         "source": "Eventbrite"
       }
     ],
     "clermont": [
       {
-        "title": "Temas con HOLCA - Housing Breakfast",
-        "startsAt": "2026-11-17T00:00:00.000Z",
-        "endsAt": "2026-11-17T00:00:00.000Z",
-        "venue": "AdventHealth Clermont Health Park (Clermont, FL)",
-        "url": "https://www.eventbrite.com/e/temas-con-holca-housing-breakfast-tickets-2003688436050",
+        "title": "A Better What's Next: How Aging Adults Are Rewriting the Rules of Care",
+        "startsAt": "2026-12-01T00:00:00.000Z",
+        "endsAt": "2026-12-01T00:00:00.000Z",
+        "venue": "Alto Clermont (Clermont, FL)",
+        "url": "https://www.eventbrite.com/e/a-better-whats-next-how-aging-adults-are-rewriting-the-rules-of-care-tickets-2003632871856",
         "source": "Eventbrite"
       },
       {
-        "title": "Singing & Emotional Regulation",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/singing-emotional-regulation-tickets-2001158778777",
+        "title": "ABC Clermont Premium Wine Tasting Experience",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "venue": "ABC Fine Wine & Spirits (Clermont, FL)",
+        "url": "https://www.eventbrite.com/e/abc-clermont-premium-wine-tasting-experience-tickets-2003353241474",
+        "source": "Eventbrite",
+        "summary": "Join us for our next in-store wine tasting on December 2nd from 5:30 to 7:30 p.m. EST at the Clermont ABC location."
+      },
+      {
+        "title": "Conversations for Women Over 40: What Does Healthy Look Like Now?",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-02T00:00:00.000Z",
+        "url": "https://www.eventbrite.com/e/conversations-for-women-over-40-what-does-healthy-look-like-now-tickets-2004684924574",
+        "source": "Eventbrite",
+        "summary": "Join women over 40 for an honest conversation about changing health priorities, aging, and caring for ourselves in this chapter of life."
+      },
+      {
+        "title": "Wipe me down Wednesday's",
+        "startsAt": "2026-12-02T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "Exhale hookah Lounge (clermont, FL)",
+        "url": "https://www.eventbrite.com/e/wipe-me-down-wednesdays-tickets-2004867363253",
         "source": "Eventbrite"
       },
       {
-        "title": "Fall Lecture Series: The Untold Story of the Edmund Fitzgerald",
-        "startsAt": "2026-11-18T00:00:00.000Z",
-        "endsAt": "2026-11-18T00:00:00.000Z",
-        "url": "https://www.eventbrite.com/e/fall-lecture-series-the-untold-story-of-the-edmund-fitzgerald-tickets-1994588419656",
+        "title": "How to Choose a (New) Career Fast",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "url": "https://www.eventbrite.co.uk/e/how-to-choose-a-new-career-fast-tickets-1993681331531",
+        "source": "Eventbrite",
+        "summary": "Steve Dalton shares a quick method of identifying potential new careers."
+      },
+      {
+        "title": "Sole'as  Weekly Thursday Night Karaoke",
+        "startsAt": "2026-12-03T00:00:00.000Z",
+        "endsAt": "2026-12-03T00:00:00.000Z",
+        "venue": "Sole'a Jamaican- Mediterranean Restaurant (Clermont, FL)",
+        "url": "https://www.eventbrite.com/e/soleas-weekly-thursday-night-karaoke-tickets-2005604788913",
         "source": "Eventbrite"
       },
       {
-        "title": "The First Pour: Good Company Social Club Debut",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-19T00:00:00.000Z",
-        "venue": "Roasted Spirit (Clermont, FL)",
-        "url": "https://www.eventbrite.com/e/the-first-pour-good-company-social-club-debut-tickets-2003932971462",
+        "title": "Pressed Flower Bookmark Workshop",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "Sunshine Book Co. (Clermont, FL)",
+        "url": "https://www.eventbrite.com/e/pressed-flower-bookmark-workshop-tickets-2003941030567",
         "source": "Eventbrite"
       },
       {
-        "title": "SCHOOL OF PROPHETS VI: Dreams & Visions III - Interpretation and Alignment",
-        "startsAt": "2026-11-19T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "url": "https://www.eventbrite.ca/e/school-of-prophets-vi-dreams-visions-iii-interpretation-and-alignment-tickets-2003064401546",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "The Nutcracker Remix",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Clermont Performing Arts Center (Clermont, FL)",
-        "url": "https://www.eventbrite.com/e/the-nutcracker-remix-tickets-2002092345099",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "Resonance of the Wild: An Outdoor Sound Healing Journey",
-        "startsAt": "2026-11-21T00:00:00.000Z",
-        "endsAt": "2026-11-21T00:00:00.000Z",
-        "venue": "Lake Hiawatha Preserve (Clermont, FL)",
-        "url": "https://www.eventbrite.com/e/resonance-of-the-wild-an-outdoor-sound-healing-journey-tickets-2002385209063",
-        "source": "Eventbrite"
-      },
-      {
-        "title": "HBR Book Webinar:  Unspeakable",
-        "startsAt": "2026-11-23T00:00:00.000Z",
-        "endsAt": "2026-11-23T00:00:00.000Z",
-        "url": "https://www.eventbrite.co.uk/e/hbr-book-webinar-unspeakable-tickets-2003706919334",
+        "title": "Movie under the stars",
+        "startsAt": "2026-12-04T00:00:00.000Z",
+        "endsAt": "2026-12-04T00:00:00.000Z",
+        "venue": "131 Chestnut St (Clermont, FL)",
+        "url": "https://www.eventbrite.com/e/movie-under-the-stars-tickets-2005096258886",
         "source": "Eventbrite"
       }
     ]
